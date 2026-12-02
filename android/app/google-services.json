@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "917071466949",
+    "project_id": "gapino-chat",
+    "storage_bucket": "gapino-chat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:917071466949:android:c2c9bff6e2060868f0bbac",
+        "android_client_info": {
+          "package_name": "com.example.gapino_chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJakAAGzsrnuAyTJRelnktRFse0CS1kWY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

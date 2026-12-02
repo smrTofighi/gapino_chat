@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"gapino-chat","appId":"1:917071466949:android:c2c9bff6e2060868f0bbac","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"gapino-chat","configurations":{"android":"1:917071466949:android:c2c9bff6e2060868f0bbac","ios":"1:917071466949:ios:638d75a233927125f0bbac"}}}}}}
